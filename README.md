@@ -1,0 +1,1 @@
+# Computational-Authorship-Attribution-of-Persian-Texts---Burrows-Delta-Analysis
